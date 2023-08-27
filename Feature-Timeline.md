@@ -11,6 +11,7 @@
 1.0.3 - Planned final 'release' of 1.0 series
 - fix for /ugetblock "Loaded blocks only" bug - using wrong parameter filter
 - add parameter to /ugetblock to specify world
+- barrels can be made change-reporting like chests 
 
 1.1.0 - Planned initial 1.1 series
 - clean, JSON-friendly data formatting of blockstate and inventory/contents data
