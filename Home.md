@@ -1,8 +1,8 @@
-URLium_1_20_1 wiki!
+URLium wiki!
 
 Introductory docs can be found in the /doc folder of the repo.
 
-Please update to the latest 1.0.2 version (previous upload was incorrect).
+Please update to the latest 1.2 version/
 
 Much appreciation to all those who are interested, feedback and bug reports, and fixes more than welcome.
 
